@@ -1,8 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "3.4.1",
+  "versionCode": 10,
+  "versionName": "3.5.0",
   "apk": "AbueloOS.apk",
-  "sha256": "d4b6ced3ab2751fb05d7ead3541297e1819769a0eea47eb9a55142dd8c999fc5",
+  "sha256": "dfed0291456a3a18a3b5301a536445117519ae9f105eed8084a387f274799274",
   "approved": true,
-  "notes": "base con actualizador"
+  "now": true,
+  "notes": "caras del inicio, videollamada con un toque, contactos del telefono, panel sin saltos"
 }
