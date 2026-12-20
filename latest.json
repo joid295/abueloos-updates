@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "3.5.0",
+  "versionCode": 11,
+  "versionName": "3.6.0",
   "apk": "AbueloOS.apk",
-  "sha256": "dfed0291456a3a18a3b5301a536445117519ae9f105eed8084a387f274799274",
+  "sha256": "a89ddf623974df0c696453624d3db6924728e81fc63a3e7958d5b6a09c51ea67",
   "approved": true,
-  "now": true,
-  "notes": "caras del inicio, videollamada con un toque, contactos del telefono, panel sin saltos"
+  "now": false,
+  "notes": "v3.6.0: contestar llamadas mas fiable, videollamada directa con pantalla Llamando, vuelve al inicio al colgar, sin Fotos ni Radio"
 }
