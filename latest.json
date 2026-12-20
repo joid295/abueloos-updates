@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "3.6.3",
+  "versionCode": 15,
+  "versionName": "3.6.4",
   "apk": "AbueloOS.apk",
-  "sha256": "746218b3524e233021b35ec85eb610d938243afdc04282e6be24bc577ecccb57",
+  "sha256": "bd54f9415138a0c201f9e76ce66d7307948ad8278ea2eb520dfef0750546140e",
   "approved": true,
   "now": false,
-  "notes": "v3.6.3: solo LLAMAR abajo; LLAMAR muestra solo contactos elegidos, sin los hijos de las caras"
+  "notes": "v3.6.4: abajo solo LLAMAR (sin WhatsApp); LLAMAR muestra solo contactos elegidos"
 }
