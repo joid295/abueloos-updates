@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "3.6.2",
+  "versionCode": 14,
+  "versionName": "3.6.3",
   "apk": "AbueloOS.apk",
-  "sha256": "5b237098a33fc115ad448f9c70d0e041f85c8e382446e5484a30ecea38f35f49",
+  "sha256": "746218b3524e233021b35ec85eb610d938243afdc04282e6be24bc577ecccb57",
   "approved": true,
   "now": false,
-  "notes": "v3.6.2: botones mas rapidos (menos espera entre toques)"
+  "notes": "v3.6.3: solo LLAMAR abajo; LLAMAR muestra solo contactos elegidos, sin los hijos de las caras"
 }
