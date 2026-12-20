@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "3.6.1",
+  "versionCode": 13,
+  "versionName": "3.6.2",
   "apk": "AbueloOS.apk",
-  "sha256": "37d15b118cd172ab162618fdbb29155d125036aaf2f4352f483e303c55da0f6d",
+  "sha256": "5b237098a33fc115ad448f9c70d0e041f85c8e382446e5484a30ecea38f35f49",
   "approved": true,
   "now": false,
-  "notes": "v3.6.1: inicio sin camara, lupa, internet, mapas ni Mas cosas; LLAMAR y WhatsApp abajo"
+  "notes": "v3.6.2: botones mas rapidos (menos espera entre toques)"
 }
