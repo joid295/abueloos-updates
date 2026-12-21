@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "3.8.0",
+  "versionCode": 23,
+  "versionName": "3.8.1",
   "apk": "AbueloOS.apk",
-  "sha256": "ec9f8c0bd2f49ead63279294f5d9f036db64604470d3c8b84d25cf9927564f9b",
+  "sha256": "ac83f23f6de07197553eff493009ee8ac4ad742d0775ef237b10b09c9b00855e",
   "approved": true,
   "now": false,
-  "notes": "v3.8.0: inicio sin hora ni bateria repetidas, sin barra de navegacion, tarjetas con borde, pregunta antes de llamar"
+  "notes": "v3.8.1: pregunta de llamada con foto grande y dos botones verde y rojo sin texto"
 }
