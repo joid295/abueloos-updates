@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "3.6.5",
+  "versionCode": 17,
+  "versionName": "3.7.0",
   "apk": "AbueloOS.apk",
-  "sha256": "0b579665499fd888b093c3116abb97c61466e6c284fd0d2a080feb3a04059ef7",
+  "sha256": "f22667dd9f166372e1baa9bba9984a9e0d876b801acb60cbef4407581704bd09",
   "approved": true,
   "now": false,
-  "notes": "v3.6.5: avatar visible en llamada de desconocido, icono de video, una sola app ocupa toda la fila"
+  "notes": "v3.7.0: inicio calido: fondo crema, fotos a toda la tarjeta con el nombre encima, barra suave de YouTube TikTok y Llamar"
 }
