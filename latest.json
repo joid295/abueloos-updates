@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "3.7.3",
+  "versionCode": 22,
+  "versionName": "3.8.0",
   "apk": "AbueloOS.apk",
-  "sha256": "7b70c6b02a46f08aa2a6ec397a738d4cb2685a0359966f497b542e6be3a4db6f",
+  "sha256": "ec9f8c0bd2f49ead63279294f5d9f036db64604470d3c8b84d25cf9927564f9b",
   "approved": true,
   "now": false,
-  "notes": "v3.7.3: al colgar cualquiera de los dos vuelve al inicio (vigila el audio de la llamada)"
+  "notes": "v3.8.0: inicio sin hora ni bateria repetidas, sin barra de navegacion, tarjetas con borde, pregunta antes de llamar"
 }
