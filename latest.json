@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
-  "versionName": "3.7.1",
+  "versionCode": 19,
+  "versionName": "3.7.2",
   "apk": "AbueloOS.apk",
-  "sha256": "6fe797d846285327a53bb162b0586ae9d0dc066d32f9be294b5c8d2938b9bb1a",
+  "sha256": "ed13d49824a811c3c73a3659e4d350109e9dd0cd0ce21213396565ddbcbac684",
   "approved": true,
   "now": false,
-  "notes": "v3.7.1: salida rapida a Ajustes y Play Store arriba del panel FAMILIA"
+  "notes": "v3.7.2: tarjetas con banda de nombre sin superposiciones, barra inferior unica, reloj con serif"
 }
