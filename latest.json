@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "3.11.0",
+  "versionCode": 32,
+  "versionName": "3.11.1",
   "apk": "AbueloOS.apk",
-  "sha256": "2c45404989b0e38f7db40d5ffb2b1e2d0d637c82641b50dd50b62af8b8d74b8f",
+  "sha256": "0729cf0c7e40f70351f9921bf29a17c88f8f8928cc068f8f29e36c0c20e36bf7",
   "approved": true,
   "now": false,
-  "notes": "v3.11.0: paleta de colores vivos en toda la app y nueva pantalla de contestar (foto grande con aro de color, botones redondos verde y rojo)"
+  "notes": "v3.11.1: al subir una foto se puede mover y hacer zoom antes de guardarla"
 }
