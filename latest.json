@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "3.6.4",
+  "versionCode": 16,
+  "versionName": "3.6.5",
   "apk": "AbueloOS.apk",
-  "sha256": "bd54f9415138a0c201f9e76ce66d7307948ad8278ea2eb520dfef0750546140e",
+  "sha256": "0b579665499fd888b093c3116abb97c61466e6c284fd0d2a080feb3a04059ef7",
   "approved": true,
   "now": false,
-  "notes": "v3.6.4: abajo solo LLAMAR (sin WhatsApp); LLAMAR muestra solo contactos elegidos"
+  "notes": "v3.6.5: avatar visible en llamada de desconocido, icono de video, una sola app ocupa toda la fila"
 }
