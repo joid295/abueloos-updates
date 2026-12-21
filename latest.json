@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "3.10.0",
+  "versionCode": 31,
+  "versionName": "3.11.0",
   "apk": "AbueloOS.apk",
-  "sha256": "5686bf528b2d4bc6f7abec401b5dcdb0f52bc38734583d35b75c197a005cc177",
+  "sha256": "2c45404989b0e38f7db40d5ffb2b1e2d0d637c82641b50dd50b62af8b8d74b8f",
   "approved": true,
   "now": false,
-  "notes": "v3.10.0: caras de colores (una por hijo) con fotos mas grandes; avisos en FAMILIA si falta bateria o pantalla completa"
+  "notes": "v3.11.0: paleta de colores vivos en toda la app y nueva pantalla de contestar (foto grande con aro de color, botones redondos verde y rojo)"
 }
