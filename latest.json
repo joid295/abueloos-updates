@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "3.7.0",
+  "versionCode": 18,
+  "versionName": "3.7.1",
   "apk": "AbueloOS.apk",
-  "sha256": "f22667dd9f166372e1baa9bba9984a9e0d876b801acb60cbef4407581704bd09",
+  "sha256": "6fe797d846285327a53bb162b0586ae9d0dc066d32f9be294b5c8d2938b9bb1a",
   "approved": true,
   "now": false,
-  "notes": "v3.7.0: inicio calido: fondo crema, fotos a toda la tarjeta con el nombre encima, barra suave de YouTube TikTok y Llamar"
+  "notes": "v3.7.1: salida rapida a Ajustes y Play Store arriba del panel FAMILIA"
 }
