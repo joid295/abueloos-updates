@@ -1,9 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "3.9.0",
+  "versionCode": 26,
+  "versionName": "3.9.1",
   "apk": "AbueloOS.apk",
-  "sha256": "c01ca5b485c128d9e3850374ffc17eb55c562e3b8c4fcea8aabc8e6b511584c6",
+  "sha256": "91fb660e8ba90aa7055476b941383005071b2801b9d667eaa600da200ce3d473",
   "approved": true,
   "now": false,
-  "notes": "v3.9.0: circulo de inicio flotante sobre WhatsApp, YouTube y TikTok; paleta calida en toda la app"
+  "notes": "v3.9.1: botones suaves en toda la app (borde fino, esquinas redondas), titulos en serif"
 }
