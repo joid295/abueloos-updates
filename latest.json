@@ -1,9 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "3.9.2",
+  "versionCode": 29,
+  "versionName": "3.9.3",
   "apk": "AbueloOS.apk",
-  "sha256": "988feff2f17e5433db0afe5df804c4c4fd27709a770ca4c8c87656704c3438e0",
+  "sha256": "f8e101fd67fb0e165b4aafe5100a043e651664f9ff1594186bdebe00e8f8b16c",
   "approved": true,
   "now": false,
-  "notes": "v3.9.2: Memo silenciado de 21:00 a 07:00 (interruptor por contacto)"
+  "notes": "v3.9.3: la pantalla grande de llamada se abre aunque el telefono tenga la pantalla apagada"
 }
