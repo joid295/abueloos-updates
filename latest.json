@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "3.9.3",
+  "versionCode": 30,
+  "versionName": "3.10.0",
   "apk": "AbueloOS.apk",
-  "sha256": "f8e101fd67fb0e165b4aafe5100a043e651664f9ff1594186bdebe00e8f8b16c",
+  "sha256": "5686bf528b2d4bc6f7abec401b5dcdb0f52bc38734583d35b75c197a005cc177",
   "approved": true,
   "now": false,
-  "notes": "v3.9.3: la pantalla grande de llamada se abre aunque el telefono tenga la pantalla apagada"
+  "notes": "v3.10.0: caras de colores (una por hijo) con fotos mas grandes; avisos en FAMILIA si falta bateria o pantalla completa"
 }
