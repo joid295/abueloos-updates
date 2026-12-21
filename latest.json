@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "3.7.2",
+  "versionCode": 20,
+  "versionName": "3.7.3",
   "apk": "AbueloOS.apk",
-  "sha256": "ed13d49824a811c3c73a3659e4d350109e9dd0cd0ce21213396565ddbcbac684",
+  "sha256": "7b70c6b02a46f08aa2a6ec397a738d4cb2685a0359966f497b542e6be3a4db6f",
   "approved": true,
   "now": false,
-  "notes": "v3.7.2: tarjetas con banda de nombre sin superposiciones, barra inferior unica, reloj con serif"
+  "notes": "v3.7.3: al colgar cualquiera de los dos vuelve al inicio (vigila el audio de la llamada)"
 }
